@@ -20,7 +20,7 @@ We operate a rigorous vulnerability disclosure ecosystem. As a participant in th
 We provide a safe harbor for independent projects. We offer:
 *   **GitHub Organization Hosting**: A centralized, audited space for code collaboration.
 *   **Edge Infrastructure**: Zero-cost, highly available serverless deployment via Cloudflare Workers, Pages, and D1.
-*   **Status Monitoring**: Mandatory onboarding to our public status page (`status.linkest.org`) for transparency and reliability.
+*   **Status Monitoring**: Network services that need public display site availability monitoring for transparency and reliability.
 
 ### 📜 Legal & Compliance
 We protect creators' rights through strict open-source compliance:
